@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230A0E20'/%3E%3Cpath d='M12 3.4l1.6 5.4 5.4 1.6-5.4 1.7L12 20.6l-1.6-8.5-5.4-1.7 5.4-1.6z' fill='%23F2BE45'/%3E%3C/svg%3E">
+<title>Privacy Policy — Vespil</title>
+<meta name="description" content="How Vespil handles your data: stored on your device, no account, no tracking.">
+<meta name="theme-color" content="#070b14">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vespil">
+<meta property="og:title" content="Privacy Policy — Vespil">
+<meta property="og:description" content="How Vespil handles your data: stored on your device, no account, no tracking.">
+<style>
+:root{
+  --bg-deep:#070b14;--bg-mid:#0d1424;--panel:#111a2c;--line:#1e2c46;
+  --ink:#e8edf7;--muted:#93a2be;--accent:#8ab4ff;--accent-2:#c9a5ff;
+  --grad:linear-gradient(135deg,var(--accent),var(--accent-2));--maxw:760px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--ink);background:var(--bg-deep);font-size:17px;line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;
+  background:
+    radial-gradient(110% 60% at 80% 0%, rgba(138,180,255,.10), transparent 62%),
+    linear-gradient(180deg,#05080f 0%,var(--bg-deep) 20%,var(--bg-mid) 55%,#04070d 100%);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(1.4px 1.4px at 12% 14%, rgba(255,255,255,.65), transparent),
+    radial-gradient(1px 1px at 78% 9%, rgba(255,255,255,.45), transparent),
+    radial-gradient(1.2px 1.2px at 34% 31%, rgba(255,255,255,.4), transparent),
+    radial-gradient(1px 1px at 88% 44%, rgba(255,255,255,.38), transparent),
+    radial-gradient(1.6px 1.6px at 22% 58%, rgba(255,255,255,.5), transparent),
+    radial-gradient(1px 1px at 62% 74%, rgba(255,255,255,.35), transparent),
+    radial-gradient(1.2px 1.2px at 8% 86%, rgba(255,255,255,.4), transparent),
+    radial-gradient(1px 1px at 70% 94%, rgba(255,255,255,.3), transparent),
+    radial-gradient(1px 1px at 46% 66%, rgba(255,255,255,.26), transparent);
+  animation:breathe 9s ease-in-out infinite;
+}
+@keyframes breathe{0%,100%{opacity:.9}50%{opacity:.6}}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:26px 22px 90px}
+
+header.top{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding:14px 0 0;margin-bottom:52px;
+}
+.mark{display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none;
+  font-weight:600;letter-spacing:.22em;font-size:14px}
+.mark svg{display:block;width:20px;height:20px}
+.langs{display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;
+  background:rgba(17,26,44,.6)}
+.langs a{
+  font-size:12.5px;font-weight:600;letter-spacing:.08em;text-decoration:none;color:var(--muted);
+  padding:5px 12px;border-radius:999px;transition:color .2s ease,background .2s ease;
+}
+.langs a:hover{color:var(--ink)}
+.langs a[aria-current="page"]{color:#0a0f1b;background:var(--grad)}
+
+h1{margin:0 0 8px;font-size:clamp(28px,5vw,38px);font-weight:600;letter-spacing:-.02em;line-height:1.12;
+  background:linear-gradient(178deg,#ffffff 10%,#e3e9f6 45%,#a5b5d1 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.updated{margin:0 0 38px;color:#7d8ba6;font-size:14px}
+h2{margin:44px 0 10px;font-size:21px;font-weight:600;letter-spacing:-.015em}
+h3{margin:26px 0 6px;font-size:16px;font-weight:600;letter-spacing:.01em;color:var(--accent)}
+p{margin:0 0 14px;text-wrap:pretty}
+ul{margin:0 0 16px;padding-left:20px}
+li{margin:0 0 8px;color:var(--muted)}
+li strong{color:var(--ink)}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(138,180,255,.32);
+  transition:color .2s ease,border-color .2s ease}
+a:hover{color:var(--accent-2);border-color:rgba(201,165,255,.6)}
+.mark,.langs a{border-bottom:0}
+strong{font-weight:600}
+.note{color:var(--muted);font-size:15.5px}
+.lang-label{margin:0 0 6px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+.summary{
+  margin:0 0 46px;padding:26px 26px 22px;border-radius:16px;
+  background:
+    linear-gradient(rgba(17,26,44,.86),rgba(17,26,44,.86)) padding-box,
+    linear-gradient(140deg,rgba(138,180,255,.7),rgba(201,165,255,.45) 50%,rgba(30,44,70,.9)) border-box;
+  border:1px solid transparent;
+}
+.summary h2{margin:0 0 12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.summary p{margin:0 0 12px;color:#c6d2e8}
+.summary p:last-child{margin-bottom:0}
+
+.card{margin:0 0 30px;padding:24px 26px;border-radius:16px;background:rgba(17,26,44,.72);
+  border:1px solid var(--line)}
+.card p{margin:0}
+.address{line-height:1.85}
+
+.ph{background:#ffe98a;color:#191204;border:1px dashed #8f7c14;border-radius:5px;
+  padding:1px 7px;font-weight:600;white-space:nowrap}
+a .ph{color:#191204}
+
+hr{border:0;border-top:1px solid var(--line);margin:52px 0 30px}
+footer{color:#7d8ba6;font-size:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:14px}
+footer a{color:var(--muted);border-bottom:0}
+footer a:hover{color:var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:rgba(138,180,255,.28)}
+
+@media(max-width:520px){
+  body{font-size:16px}
+  .wrap{padding:22px 18px 70px}
+  header.top{margin-bottom:38px}
+  h2{margin-top:36px;font-size:19px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{
+  body{background:#fff;color:#111}
+  body::before,body::after{display:none}
+  h1{-webkit-text-fill-color:#111;color:#111}
+  a{color:#111}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="mark" href="index.html">
+      <svg viewBox="0 0 20 20" aria-hidden="true">
+        <defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#8ab4ff"/><stop offset="1" stop-color="#c9a5ff"/>
+        </linearGradient></defs>
+        <path d="M10 1.2l1.9 5.1 5.1 1.9-5.1 1.9L10 15.2 8.1 10.1 3 8.2l5.1-1.9z" fill="url(#gm)"/>
+        <circle cx="16.4" cy="15.6" r="1.4" fill="#8ab4ff" opacity=".7"/>
+      </svg>
+      VESPIL
+    </a>
+    <nav class="langs" aria-label="Language">
+      <a href="datenschutz.html">DE</a>
+      <a href="privacy.html" aria-current="page">EN</a>
+    </nav>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 21 August 2026</p>
+
+  <div class="summary">
+    <h2>The short version</h2>
+    <p>Vespil reminds you about bills you still need to pay. To do that, the app needs no account, no server and no sign-up.</p>
+    <p>Your bills stay on your device. With Vespil&nbsp;Pro they also sync between your devices through your own personal iCloud — inside your Apple account, which <strong>only you</strong> can access.</p>
+    <p>There is no analytics, no advertising, no tracking and no sharing with third parties. The developer of this app never sees your bill data.</p>
+  </div>
+
+  <h2>1. Who is responsible</h2>
+  <div class="card">
+    <p class="address">
+      <strong>Luca Porru</strong><br>
+      Längfeldweg 25<br>
+      2504 Biel<br>
+      Switzerland
+    </p>
+  </div>
+  <p>Email: <a href="mailto:l.porru@icloud.com">l.porru@icloud.com</a></p>
+
+  <h2>2. What data the app holds</h2>
+  <p>Everything in Vespil is entered by you or captured by scanning a QR bill. Depending on the bill, that includes:</p>
+  <ul>
+    <li>Payee name, amount, currency, due date</li>
+    <li>Optionally: IBAN, reference number, payee address, note, category</li>
+    <li>Optionally: photos or PDF documents you attach</li>
+    <li>Settings such as your reminder time or dark mode preference</li>
+  </ul>
+  <p class="note">Vespil does not make payments and does not verify payment details. It is a reminder tool, not payment software.</p>
+
+  <h2>3. Where that data is stored</h2>
+
+  <h3>Free version</h3>
+  <p>Your data is stored locally on your device only. It is included in your regular iPhone backup if you have one set up, so it is not lost if your device is. That backup is governed by Apple’s terms.</p>
+
+  <h3>Vespil Pro: syncing through iCloud</h3>
+  <p>With Vespil Pro, your bills are written to the <strong>private database of your own iCloud account</strong> through Apple’s CloudKit and kept in sync across your devices. This means:</p>
+  <ul>
+    <li>The data lives in your Apple account, not on any server operated by the developer.</li>
+    <li>The developer of this app has <strong>no access</strong> to it and can neither read nor analyse it.</li>
+    <li>Storage with Apple is governed by Apple’s privacy policy.</li>
+    <li>You can stop syncing at any time by turning iCloud off for Vespil in your iOS settings.</li>
+  </ul>
+
+  <h2>4. Permissions</h2>
+  <p>Vespil only asks for permissions that a specific feature needs. You can revoke any of them at any time in your iOS settings.</p>
+  <ul>
+    <li><strong>Camera</strong> — for scanning QR bills and photographing documents. The camera image is processed entirely on your device and is never transmitted anywhere. A scanned QR code is filled straight into the form; the image itself is not stored unless you deliberately save it as an attachment.</li>
+    <li><strong>Photo library</strong> — only when you pick an existing image as an attachment yourself. Vespil does not read your library beyond that.</li>
+    <li><strong>Notifications</strong> — for your reminders. These are scheduled and delivered locally on your device. No push messages are sent from any server, and the content of your reminders never leaves your device.</li>
+  </ul>
+
+  <h2>5. Purchases</h2>
+  <p>Vespil Pro is a one-time in-app purchase. Payment is handled entirely by Apple through the App Store. The developer receives no payment details from Apple — only aggregated, anonymous sales reports. Card or bank details are never passed to the app.</p>
+
+  <h2>6. What Vespil does not do</h2>
+  <ul>
+    <li>No analytics, statistics or tracking tools</li>
+    <li>No advertising and no ad networks</li>
+    <li>No sharing or selling of data to third parties</li>
+    <li>No user accounts and no sign-up</li>
+    <li>No third-party components that could collect data</li>
+    <li>No server of its own where content would be stored</li>
+  </ul>
+
+  <h2>7. Retention and deletion</h2>
+  <p>There is no automatic retention period, because you decide what stays. You are in full control at all times:</p>
+  <ul>
+    <li>Delete individual bills directly in the app; their attachments are removed with them.</li>
+    <li>In Settings you can remove the attachments of archived bills in one go.</li>
+    <li>Deleting the app removes the locally stored data with it.</li>
+    <li>Data held in iCloud is managed through your Apple account in your iOS settings.</li>
+  </ul>
+
+  <h2>8. Your rights</h2>
+  <p>Under Swiss data protection law and comparable regulations you have rights to access, correct, delete and receive a copy of your data.</p>
+  <p>With Vespil these rights largely have nothing to attach to — in your favour: because the developer does not collect, store or have access to any of your data, there is nothing on his side to disclose or erase. Control rests entirely with you and your device.</p>
+  <p>If you have questions about privacy regardless, write to <a href="mailto:l.porru@icloud.com">l.porru@icloud.com</a>.</p>
+
+  <h2>9. Children</h2>
+  <p>Vespil is not directed at children and knowingly collects no data from children. As the app transmits no data to the developer at all, no particular risk arises in this respect.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>If what Vespil does changes, this policy is updated accordingly. The date of the last change appears at the top of this page. Significant changes are additionally announced in the app.</p>
+
+  <h2>11. Contact</h2>
+  <p>For questions about this policy or the app: <a href="mailto:l.porru@icloud.com">l.porru@icloud.com</a></p>
+
+  <hr>
+  <footer>
+    <nav aria-label="Legal">
+      <a href="index.html">Home</a>
+      <a href="impressum.html">Legal notice</a>
+      <a href="datenschutz.html">Deutsch</a>
+    </nav>
+    <div>© 2026 Luca Porru · Vespil</div>
+  </footer>
+
+</div>
+</body>
+</html>
